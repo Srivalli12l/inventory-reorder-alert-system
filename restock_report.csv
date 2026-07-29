@@ -1,0 +1,4 @@
+Item,Quantity,Threshold,Priority,Reorder
+Mouse,10,20,LOW,10
+Monitor,5,15,LOW,10
+Printer,8,20,LOW,12
